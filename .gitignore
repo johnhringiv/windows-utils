@@ -1,0 +1,8 @@
+# Build output
+*.exe
+*.pdb
+
+# Runtime files written next to the exe
+game-affinity/config.json
+game-affinity/log.txt
+game-affinity/widget.pos
